@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 5 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-ECommerceSuite" class="navigator-link">
+              <span class="suite-name border-failed">ECommerceSuite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-ECommerceSuite" class="navigator-link ">
+                    <span>C:\Users\CHAKRI\eclipse-workspace\ECommerce_Testing_Assignment\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-ECommerceSuite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-ECommerceSuite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-ECommerceSuite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-ECommerceSuite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-ECommerceSuite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-ECommerceSuite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">9 methods, 5 failed,   4 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-ECommerceSuite" class="hide-methods failed suite-ECommerceSuite"> (hide)</a> <!-- hide-methods failed suite-ECommerceSuite -->
+                      <a href="#" panel-name="suite-ECommerceSuite" class="show-methods failed suite-ECommerceSuite"> (show)</a> <!-- show-methods failed suite-ECommerceSuite -->
+                    </span>
+                    <div class="method-list-content failed suite-ECommerceSuite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ECommerceSuite" title="tests.HomePageTest" class="method navigator-link" hash-for-method="testClickAllCategoriesAndCheckProducts">testClickAllCategoriesAndCheckProducts</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ECommerceSuite" title="tests.HomePageTest" class="method navigator-link" hash-for-method="testFooterLinksNavigation">testFooterLinksNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ECommerceSuite" title="tests.HomePageTest" class="method navigator-link" hash-for-method="testRecentlyViewedProduct">testRecentlyViewedProduct</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ECommerceSuite" title="tests.HomePageTest" class="method navigator-link" hash-for-method="testSearchBarFunctionality">testSearchBarFunctionality</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ECommerceSuite" title="tests.CartPageTest" class="method navigator-link" hash-for-method="verifyTwoBooksAddedToCart">verifyTwoBooksAddedToCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-ECommerceSuite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-ECommerceSuite" class="hide-methods passed suite-ECommerceSuite"> (hide)</a> <!-- hide-methods passed suite-ECommerceSuite -->
+                      <a href="#" panel-name="suite-ECommerceSuite" class="show-methods passed suite-ECommerceSuite"> (show)</a> <!-- show-methods passed suite-ECommerceSuite -->
+                    </span>
+                    <div class="method-list-content passed suite-ECommerceSuite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ECommerceSuite" title="tests.RegistrationPageTest" class="method navigator-link" hash-for-method="negativeRegistrationTest_FirstNameEmpty">negativeRegistrationTest_FirstNameEmpty</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ECommerceSuite" title="tests.HomePageTest" class="method navigator-link" hash-for-method="testPrintAllCategories">testPrintAllCategories</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ECommerceSuite" title="tests.HomePageTest" class="method navigator-link" hash-for-method="testRegisterLinkNavigation">testRegisterLinkNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ECommerceSuite" title="tests.HomePageTest" class="method navigator-link" hash-for-method="testloginLinkNavigation">testloginLinkNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-ECommerceSuite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-ECommerceSuite" class="panel ECommerceSuite">
+          <div class="suite-ECommerceSuite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.HomePageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testClickAllCategoriesAndCheckProducts">
+                  </a> <!-- testClickAllCategoriesAndCheckProducts -->
+                  <span class="method-name">testClickAllCategoriesAndCheckProducts</span>
+                  <div class="stack-trace">java.lang.AssertionError: Less than 3 products found in category: COMPUTERS expected [true] but found [false]
+	at tests.HomePageTest.testClickAllCategoriesAndCheckProducts(HomePageTest.java:79)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at tests.Runner.main(Runner.java:11)
+... Removed 25 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testFooterLinksNavigation">
+                  </a> <!-- testFooterLinksNavigation -->
+                  <span class="method-name">testFooterLinksNavigation</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: java.util.concurrent.TimeoutException
+Build info: version: &apos;4.21.0&apos;, revision: &apos;79ed462ef4&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [24156410652b51838d5948dcddaee775, clickElement {id=f.73DC7A8A4179FF11AF6EDE63BD598161.d.074F10AF54064A833F1E47CE6374CC22.e.62}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.135, chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c..., userDataDir: C:\Users\CHAKRI\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57037}, goog:processID: 25792, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57037/devtoo..., se:cdpVersion: 142.0.7444.135, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (24156410652b51838d5948dcddaee775)] -&gt; css selector: div.footer a]
+Session ID: 24156410652b51838d5948dcddaee775
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:399)
+	at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:42)
+	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute(JdkHttpClient.java:355)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:187)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at pages.HomePage.clickAllFooterLinks(HomePage.java:141)
+	at tests.HomePageTest.testFooterLinksNavigation(HomePageTest.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at tests.Runner.main(Runner.java:11)
+Caused by: java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:382)
+	... 35 more
+... Removed 22 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRecentlyViewedProduct">
+                  </a> <!-- testRecentlyViewedProduct -->
+                  <span class="method-name">testRecentlyViewedProduct</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: .product-item h2 a (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.21.0&apos;, revision: &apos;79ed462ef4&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.135, chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c..., userDataDir: C:\Users\CHAKRI\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57037}, goog:processID: 25792, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57037/devtoo..., se:cdpVersion: 142.0.7444.135, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 24156410652b51838d5948dcddaee775
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at pages.HomePage.viewFirstProductAndGetName(HomePage.java:90)
+	at tests.HomePageTest.testRecentlyViewedProduct(HomePageTest.java:118)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at tests.Runner.main(Runner.java:11)
+... Removed 22 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSearchBarFunctionality">
+                  </a> <!-- testSearchBarFunctionality -->
+                  <span class="method-name">testSearchBarFunctionality</span>
+                  <div class="stack-trace">java.lang.AssertionError: URL did not update after search! expected [true] but found [false]
+	at tests.HomePageTest.testSearchBarFunctionality(HomePageTest.java:99)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at tests.Runner.main(Runner.java:11)
+... Removed 25 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ECommerceSuite-class-failed -->
+          <div class="suite-ECommerceSuite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.CartPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyTwoBooksAddedToCart">
+                  </a> <!-- verifyTwoBooksAddedToCart -->
+                  <span class="method-name">verifyTwoBooksAddedToCart</span>
+                  <div class="stack-trace">java.lang.AssertionError: Product NOT found in cart with correct price: Product{name=&apos;Fiction&apos;, price=&apos;24.00&apos;, url=&apos;https://demowebshop.tricentis.com/fiction&apos;} expected [true] but found [false]
+	at tests.CartPageTest.verifyTwoBooksAddedToCart(CartPageTest.java:78)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at tests.Runner.main(Runner.java:11)
+... Removed 25 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ECommerceSuite-class-failed -->
+          <div class="suite-ECommerceSuite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.HomePageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testPrintAllCategories">
+                  </a> <!-- testPrintAllCategories -->
+                  <span class="method-name">testPrintAllCategories</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRegisterLinkNavigation">
+                  </a> <!-- testRegisterLinkNavigation -->
+                  <span class="method-name">testRegisterLinkNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testloginLinkNavigation">
+                  </a> <!-- testloginLinkNavigation -->
+                  <span class="method-name">testloginLinkNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ECommerceSuite-class-passed -->
+          <div class="suite-ECommerceSuite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.RegistrationPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="negativeRegistrationTest_FirstNameEmpty">
+                  </a> <!-- negativeRegistrationTest_FirstNameEmpty -->
+                  <span class="method-name">negativeRegistrationTest_FirstNameEmpty</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ECommerceSuite-class-passed -->
+        </div> <!-- panel ECommerceSuite -->
+        <div panel-name="test-xml-ECommerceSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\CHAKRI\eclipse-workspace\ECommerce_Testing_Assignment\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;ECommerceSuite&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;HomePageTests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;tests.CartPageTest&quot;/&gt;
+      &lt;class name=&quot;tests.HomePageTest&quot;/&gt;
+      &lt;class name=&quot;tests.RegistrationPageTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- HomePageTests --&gt;
+&lt;/suite&gt; &lt;!-- ECommerceSuite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-ECommerceSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for ECommerceSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">HomePageTests (3 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-ECommerceSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for ECommerceSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-ECommerceSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for ECommerceSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_ECommerceSuite');
+function tableData_ECommerceSuite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(9);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'testFooterLinksNavigation')
+data.setCell(0, 2, 'tests.HomePageTest')
+data.setCell(0, 3, 194816);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'testClickAllCategoriesAndCheckProducts')
+data.setCell(1, 2, 'tests.HomePageTest')
+data.setCell(1, 3, 32416);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'testSearchBarFunctionality')
+data.setCell(2, 2, 'tests.HomePageTest')
+data.setCell(2, 3, 23573);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'testloginLinkNavigation')
+data.setCell(3, 2, 'tests.HomePageTest')
+data.setCell(3, 3, 22054);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'testRegisterLinkNavigation')
+data.setCell(4, 2, 'tests.HomePageTest')
+data.setCell(4, 3, 20932);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'verifyTwoBooksAddedToCart')
+data.setCell(5, 2, 'tests.CartPageTest')
+data.setCell(5, 3, 17963);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'testRecentlyViewedProduct')
+data.setCell(6, 2, 'tests.HomePageTest')
+data.setCell(6, 3, 10134);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'testPrintAllCategories')
+data.setCell(7, 2, 'tests.HomePageTest')
+data.setCell(7, 3, 10112);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'negativeRegistrationTest_FirstNameEmpty')
+data.setCell(8, 2, 'tests.RegistrationPageTest')
+data.setCell(8, 3, 1448);
+window.suiteTableData['ECommerceSuite']= { tableData: data, tableDiv: 'times-div-ECommerceSuite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 5 minutes</span>
+              <div id="times-div-ECommerceSuite">
+              </div> <!-- times-div-ECommerceSuite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-ECommerceSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for ECommerceSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-ECommerceSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-ECommerceSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.CartPageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyTwoBooksAddedToCart</span>
+                <span class="method-start">6268 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">24239 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.HomePageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">24557 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testClickAllCategoriesAndCheckProducts</span>
+                <span class="method-start">28931 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshotOnFailure([TestResult name=testClickAllCategoriesAndCheckProducts status=FAILURE method=HomePageTest.testClick...)</span>
+                <span class="method-start">61347 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testFooterLinksNavigation</span>
+                <span class="method-start">61487 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshotOnFailure([TestResult name=testFooterLinksNavigation status=FAILURE method=HomePageTest.testFooterLinksNavigat...)</span>
+                <span class="method-start">256303 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">testPrintAllCategories</span>
+                <span class="method-start">260187 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testRecentlyViewedProduct</span>
+                <span class="method-start">270299 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshotOnFailure([TestResult name=testPrintAllCategories status=SUCCESS method=HomePageTest.testPrintAllCategories()[...)</span>
+                <span class="method-start">270299 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshotOnFailure([TestResult name=testRecentlyViewedProduct status=FAILURE method=HomePageTest.testRecentlyViewedProd...)</span>
+                <span class="method-start">280448 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">testRegisterLinkNavigation</span>
+                <span class="method-start">280544 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshotOnFailure([TestResult name=testRegisterLinkNavigation status=SUCCESS method=HomePageTest.testRegisterLinkNavig...)</span>
+                <span class="method-start">301477 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testSearchBarFunctionality</span>
+                <span class="method-start">301478 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshotOnFailure([TestResult name=testSearchBarFunctionality status=FAILURE method=HomePageTest.testSearchBarFunction...)</span>
+                <span class="method-start">325051 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">testloginLinkNavigation</span>
+                <span class="method-start">325187 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshotOnFailure([TestResult name=testloginLinkNavigation status=SUCCESS method=HomePageTest.testloginLinkNavigation(...)</span>
+                <span class="method-start">347243 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">347244 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.RegistrationPageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">347511 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">negativeRegistrationTest_FirstNameEmpty</span>
+                <span class="method-start">352190 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">353638 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

@@ -1,0 +1,9 @@
+<suite name="ECommerceSuite">
+    <test name="HomePageTests">
+        <classes>
+            <class name="tests.CartPageTest"/>
+            <class name="tests.HomePageTest"/>
+            <class name="tests.RegistrationPageTest"/>
+        </classes>
+    </test>
+</suite>
